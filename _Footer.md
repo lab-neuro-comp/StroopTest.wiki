@@ -1,1 +1,1 @@
-![iconStroopTest](https://raw.githubuser-content.com/wiki/lab-neuro-comp/StroopTest/img/footer.png)
+![labneuro](https://raw.githubuser-content.com/wiki/lab-neuro-comp/StroopTest/img/footer.png)
