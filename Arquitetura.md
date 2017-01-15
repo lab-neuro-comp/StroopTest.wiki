@@ -1,14 +1,17 @@
 # Introdução
 
+Este documento explica de forma sucinta a arquitetura do programa StroopTest. 
 
+
+# Restrições e Metas Arquiteturais
+
+## Suportabilidade
+
+O programa é compatível com computadores de sistema operacional windows xp ou superior.
+## Ferramentas de Desenvolvimento
+
+O projeto está desenvolvido como uma solução do Microsoft Visual Studio 2015, utilizando a seguinte framework: 
 ![Framework](https://raw.githubusercontent.com/wiki/lab-neuro-comp/StroopTest/img/framework.png)
-
-
-## Objetivo
-
-## Escopo
-
-## Restrições e Metas Arquiteturais
 
 # Visão Geral
 
