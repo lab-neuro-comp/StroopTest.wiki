@@ -200,3 +200,36 @@ Opção para transmitir o áudio gravado durante a execução do teste, se o pro
 Exportar como .csv
 Opção para exportar os dados em arquivo formato texto delimitado em local a ser informado.
 
+## Instruções para o teste
+
+
+O participante deve ser orientado para execução de forma clara e uniforme entre os experimentares e o grupo de participantes.
+
+Para o Stroop clássico as instruções básicas praticadas são :
+“Nesta tarefa você deve falar o nome da cor em que as palavras estão pintadas.”
+ou 
+“Nesta tarefa você deve ler a palavra apresentada na tela.” 
+
+Estas instruções estão no menu Ajuda e podem ser editadas no arquivo editableInstructions.txt na pasta StroopTestFiles especificamente na sua instalação.
+
+
+## Informações Técnicas
+
+
+Toda a configuração de programas e listas criadas são armazenadas em arquivos formato texto, que não devem ser acessados diretamente, apenas via aplicação.
+
+Para gravação do arquivo de áudio é necessário que o arquivo de biblioteca NAudio.dll esteja na pasta da aplicação.
+
+Esta aplicação foi desenvolvida utilizando a linguagem C# na plataforma IDE Visual Studio, compatível com sistema operacional Windows Vista ou superior.
+
+Utilize o link https://github.com/lab-neuro-comp/StroopTest para baixar o arquivo executável, StroopTest.exe, para instalação ou atualização.
+
+Para instalação, o arquivo executável deve ser colocado em uma pasta exclusiva para aplicação onde serão organizadas as pastas de operação após a primeira execução do teste conforme descrito a seguir:
+- Stroop (pasta criada pelo usuário para uso exclusivo da aplicação)
+	- StroopTestFiles (arquivos gerados pela aplicação para execução do teste)
+		-lst (listas de estímulos)
+		-prg (programas definidos)
+	- data (dados de execução do teste e arquivos de áudio de respostas do participante)
+- backup (arquivos escolhidos)
+
+Para atualização, o novo arquivo executável deve ser colocado na mesma  pasta em que está localizada a versão corrente, substituindo o arquivo de mesmo nome.
