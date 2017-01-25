@@ -4,9 +4,9 @@ Esta aplicação propõe a apresentação de elementos em sequência com tempos 
 #Índice
 
 
-[1. Apresentação]()
+[1. Apresentação](https://github.com/lab-neuro-comp/StroopTest/wiki/Ajuda-StroopTest#1-apresenta%C3%A7%C3%A3o)
 
-[2. Menu]()
+[2. Menu](https://github.com/lab-neuro-comp/StroopTest/wiki/Ajuda-StroopTest/#2-menu)
 
 # 1. Apresentação
 O StroopTest++ consiste de três procedimentos básicos:
