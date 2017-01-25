@@ -1,1 +1,0 @@
-Definição da Folha de Estilo
