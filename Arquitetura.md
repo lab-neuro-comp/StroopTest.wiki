@@ -21,3 +21,6 @@ O projeto está desenvolvido como uma solução do Microsoft Visual Studio 2015,
 
 ![Pacotes](https://raw.githubusercontent.com/wiki/lab-neuro-comp/StroopTest/img/pack_diagram.png)
 ## Diagrama de Classe
+
+### Models
+![Models](https://raw.githubusercontent.com/wiki/lab-neuro-comp/StroopTest/img/models_package.png)
